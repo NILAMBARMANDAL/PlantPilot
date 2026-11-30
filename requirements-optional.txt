@@ -1,0 +1,25 @@
+# Optional, heavier upgrades over the zero-config heuristic fallbacks.
+# Install only the pieces you want; each is used independently (see
+# config.py / .env.example for the corresponding *_backend setting).
+
+# Real dense embeddings + cross-encoder reranking (instead of the TF-IDF/SVD
+# and lexical-overlap fallbacks). CPU-only install shown; swap in a CUDA
+# build of torch first if you have a GPU.
+sentence-transformers>=2.7
+torch>=2.2
+
+# Real YOLO-based layout detection (instead of PyMuPDF's native table-finder
+# + vector-drawing clustering). Downloads a pretrained COCO model on first
+# use - for genuinely good document-layout detection in production, swap in
+# a layout-specific checkpoint (e.g. a DocLayNet-finetuned YOLO model).
+ultralytics>=8.2
+
+# Real OCR for scanned (non-digital) PDFs. Also requires installing the
+# Tesseract binary itself (not pip-installable): on Windows via
+# https://github.com/UB-Mannheim/tesseract/wiki, on macOS `brew install
+# tesseract`, on Debian/Ubuntu `apt install tesseract-ocr`.
+pytesseract>=0.3.10
+pillow>=10.0
+
+# Gemini backend for the VLM captioner and the agent's answer generation.
+google-generativeai>=0.5

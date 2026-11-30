@@ -1,0 +1,21 @@
+# Core - always installed, the whole pipeline runs end-to-end on these alone
+# (with graceful heuristic fallbacks for the optional components below).
+pymupdf>=1.24
+rank-bm25>=0.2.2
+scikit-learn>=1.4
+numpy>=1.26,<2.1
+pandas>=2.1
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+reportlab>=4.1
+tqdm>=4.66
+requests>=2.31
+pytest>=8.0
+
+# Real agentic orchestration (lightweight, pure-Python, no GPU needed).
+langgraph>=0.2,<0.3
+langchain-core>=0.3,<0.4
+
+# See requirements-optional.txt for the heavier, optional pieces (real YOLO
+# layout detection, sentence-transformer embeddings/reranking, Gemini).

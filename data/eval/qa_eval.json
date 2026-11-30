@@ -1,0 +1,114 @@
+[
+  {
+    "id": "q1",
+    "question": "At what ammonia concentration is the exposure considered immediately dangerous to life and health?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["sds_nh3_storage"],
+    "gold_answer_keywords": ["300", "idlh"]
+  },
+  {
+    "id": "q2",
+    "question": "What action is required at the Site Alarm Level 2 ammonia concentration?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["sds_nh3_storage"],
+    "gold_answer_keywords": ["evacuation", "scba"]
+  },
+  {
+    "id": "q3",
+    "question": "What standard is used to size the pressure relief devices on the ammonia storage vessel?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["sds_nh3_storage"],
+    "gold_answer_keywords": ["api", "520"]
+  },
+  {
+    "id": "q4",
+    "question": "What is the target dissolved oxygen range during the aeration phase of the SBR cycle?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["equipment_manual_sbr2"],
+    "gold_answer_keywords": ["0.3", "0.8"]
+  },
+  {
+    "id": "q5",
+    "question": "How long does the settle phase typically last in the ANAMMOX batch cycle?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["equipment_manual_sbr2"],
+    "gold_answer_keywords": ["45", "min"]
+  },
+  {
+    "id": "q6",
+    "question": "What nitrite level triggers a reduced aeration setpoint for the next batch?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["equipment_manual_sbr2"],
+    "gold_answer_keywords": ["12", "nitrite"]
+  },
+  {
+    "id": "q7",
+    "question": "What is the reporting window for a Tier 2 process safety event?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["psm_incident_procedure"],
+    "gold_answer_keywords": ["24", "notification"]
+  },
+  {
+    "id": "q8",
+    "question": "What investigation methods are required for Tier 1 and Tier 2 process safety events?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["psm_incident_procedure"],
+    "gold_answer_keywords": ["5-whys", "fault-tree"]
+  },
+  {
+    "id": "q9",
+    "question": "Within how many days must a root-cause investigation be documented?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["psm_incident_procedure"],
+    "gold_answer_keywords": ["30", "days"]
+  },
+  {
+    "id": "q10",
+    "question": "What is the flammable vapour-air concentration range for ammonia?",
+    "route": "retrieval",
+    "answerable": true,
+    "relevant_doc_ids": ["sds_nh3_storage"],
+    "gold_answer_keywords": ["16", "25"]
+  },
+  {
+    "id": "q11",
+    "question": "We are reading 210 ppm, what is the margin to the 300 ppm IDLH threshold?",
+    "route": "calculation",
+    "answerable": true,
+    "relevant_doc_ids": [],
+    "gold_answer_keywords": ["90", "30"]
+  },
+  {
+    "id": "q12",
+    "question": "Convert a relief valve set pressure of 10 bar to psi, is that within overpressure limits?",
+    "route": "calculation",
+    "answerable": true,
+    "relevant_doc_ids": [],
+    "gold_answer_keywords": ["psi"]
+  },
+  {
+    "id": "q13",
+    "question": "What is the recommended marinade time for grilled salmon?",
+    "route": "retrieval",
+    "answerable": false,
+    "relevant_doc_ids": [],
+    "gold_answer_keywords": []
+  },
+  {
+    "id": "q14",
+    "question": "What is the quarterly revenue target for the marketing department?",
+    "route": "retrieval",
+    "answerable": false,
+    "relevant_doc_ids": [],
+    "gold_answer_keywords": []
+  }
+]
